@@ -48,7 +48,8 @@ function createGrid(numOfCellsInRow){
         event.target.style.backgroundColor = pencilColor;
     }
 });}}
-grid.addEventListener("mousedown", ()=> {
+grid.addEventListener("mousedown", (event)=> {
+    event.preventDefault();
     draw = true;
 });
 grid.addEventListener("mouseup", ()=> draw = false);
