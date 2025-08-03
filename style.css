@@ -1,0 +1,56 @@
+*{
+    /* outline: 2px solid red; */
+    margin: 0;
+    padding: 0;
+}
+body{
+    outline: 2px solid brown;
+}
+header{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    margin-bottom: 10px;
+    background-color: beige;
+
+}
+h1{
+    color: rebeccapurple;
+}
+.grid{
+    height: 500px;
+    width: 500px;
+    margin: 20px;
+    outline: 2px solid pink;
+    display: flex;
+    flex-wrap: wrap;
+}
+.controls{
+    height: 500px;
+    width: 300px;
+    margin: 20px;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    align-items: center;
+
+}
+.parentDiv{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+    margin: 30px;
+}
+.cell{
+    box-sizing: border-box;
+}
+button{
+    height: 80px;
+    width: 80px;
+}
+.blackColorBtn{
+    background-color: black;
+    color: white;
+}
